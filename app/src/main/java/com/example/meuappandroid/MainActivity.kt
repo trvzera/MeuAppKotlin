@@ -15,17 +15,17 @@ class MainActivity : AppCompatActivity() {
         val btn = findViewById<Button>(R.id.btn)
 
         btn.setOnClickListener {
-            val digitado = editText.text.toString().trim()
+            val destino = editText.text.toString().trim()
 
-            if (digitado.isEmpty()) {
-                Toast.makeText(this, "Por favor, digite algo!", Toast.LENGTH_SHORT)
+            if (destino.isEmpty()) {
+                Toast.makeText(this, "Por favor, digite um destino algo!", Toast.LENGTH_SHORT)
                     .show()
             } else {
-                txtView.text = "Digitado: $digitado!"
+                txtView.text = "Rumo: $destino! 🚀"
 
                 Toast.makeText(
                     this,
-                    "$digitado",
+                    "Calculando rota para: $destino! 🚀",
                     Toast.LENGTH_LONG
                 ).show()
 
